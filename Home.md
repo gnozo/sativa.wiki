@@ -1,0 +1,1 @@
+Dear GitHub, I truly mean to expand this miracle.nu webpage which is now a very low tech blog, but used to be an all html/css experimental ground. I intend to make the website some kind of playground once again, with all sort of projects which share the Miracle database, and experiment broadly on manners of generating original settings and unique user-interaction-oriented games. 
